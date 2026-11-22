@@ -5,42 +5,42 @@
     "id": "baia-mare-spire-uia",
     "title": "Renaturation par phytoremédiation à Baia Mare",
     "publishedAt": "2026-11-01T14:12:30.769Z",
-    "ageDays": 14
+    "ageDays": 21
   },
   "lastRun": {
     "status": "ATTENTION",
     "message": "Aucune candidate n'a satisfait le contrat éditorial ; la fiche précédente reste publiée.",
-    "startedAt": "2026-11-15T14:38:17.904Z",
-    "finishedAt": "2026-11-15T14:39:08.720Z",
+    "startedAt": "2026-11-22T15:11:10.807Z",
+    "finishedAt": "2026-11-22T15:12:00.236Z",
     "discoveryFailures": [],
     "networkRequests": 20,
     "editorCalls": 1,
     "editorAttempts": 2,
     "rejections": [
       {
-        "candidate": "https://www.uitp.org/news/smart-ways-to-antwerp-pioneering-sustainable-commuting/",
-        "title": "Antwerp — Smart Ways to Antwerp: PIONEERing Sustainable Commuting",
+        "candidate": "https://southasia.iclei.org/rising-temperatures-rising-solutions-south-asias-path-to-heat-resilience/",
+        "title": "Ahmedabad — Rising Temperatures, Rising Solutions: South Asia’s Path to Heat Resilience",
+        "reason": "Un même passage est répété dans deux sections : « south asia hub du global heat health » (human et limitations)."
+      },
+      {
+        "candidate": "https://avpn.asia/resources/blog/as-temperatures-soar-philanthropy-can-power-up-south-asias-cooling-innovators/",
+        "title": "Ashden Award for Cooling",
         "reason": "Dossier de preuves insuffisant : deux sources sur deux domaines sont requises."
       },
       {
-        "candidate": "https://climate-adapt.eea.europa.eu/en/metadata/case-studies/paris-oasis-schoolyard-programme-france",
-        "title": "Paris Oasis schoolyards",
-        "reason": "Un même passage est répété dans deux sections : « indique qu a fin 2022 75 cours » (human et example3)."
+        "candidate": "https://cee.mit.edu/time-op-ed-how-south-asia-can-adapt-to-extreme-heat/",
+        "title": "Extreme — Time Op-ed: How South Asia Can Adapt to Extreme Heat",
+        "reason": "Dossier de preuves insuffisant : deux sources sur deux domaines sont requises."
       },
       {
         "candidate": "https://ok.pontevedra.gal/en/road-safety-zero-deaths/",
         "title": "Pontevedra car-free city centre",
-        "reason": "Édition refusée : Le dossier fourni est insuffisant pour rédiger une fiche détaillée et vérifiable. Les deux sources jointes sont incomplètes (extraits tronqués) et n’énoncent pas les règles, dates, chiffres, acteurs ou résultats concrets nécessaires : on ne peut décrire qui fait quoi, quand, avec quels seuils ou quels effets mesurés. Je refuse parce que le projet n’est pas documenté ici de manière à produire la fiche exigée (règles opérationnelles, chronologie précise et retours chiffrés manquent)."
+        "reason": "Édition refusée : Le dossier fourni ne contient pas assez de preuves concrètes et chiffrées pour rédiger une fiche détaillée et vérifiable. Les deux sources listées sont des pages générales et un entretien sans description complète et datée des règles, des acteurs précis, des étapes opérationnelles, des résultats mesurés ou des chiffres vérifiables (par ex. dates d'entrée en vigueur, périmètre exact piétonnisé, réductions d'accidents chiffrées). Selon le contrat, il faut des éléments concrets (qui fait quoi, quand, avec quels résultats) ; faute de tels éléments, je dois refuser."
       },
       {
-        "candidate": "https://uia.urban-initiative.eu/en/uia-cities/antwerp-call2",
-        "title": "antwerp call2",
-        "reason": "Dossier de preuves insuffisant : deux sources sur deux domaines sont requises."
-      },
-      {
-        "candidate": "https://uia.urban-initiative.eu/en/uia-cities/aveiro",
-        "title": "aveiro",
-        "reason": "Budget de lecture hebdomadaire atteint avant la preuve primaire."
+        "candidate": "https://climate-adapt.eea.europa.eu/en/metadata/case-studies/paris-oasis-schoolyard-programme-france",
+        "title": "Paris Oasis schoolyards",
+        "reason": "Plafond de rédactions IA par cycle atteint."
       }
     ]
   },
