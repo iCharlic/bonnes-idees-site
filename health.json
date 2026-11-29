@@ -5,42 +5,42 @@
     "id": "baia-mare-spire-uia",
     "title": "Renaturation par phytoremédiation à Baia Mare",
     "publishedAt": "2026-11-01T14:12:30.769Z",
-    "ageDays": 21
+    "ageDays": 28
   },
   "lastRun": {
     "status": "ATTENTION",
     "message": "Aucune candidate n'a satisfait le contrat éditorial ; la fiche précédente reste publiée.",
-    "startedAt": "2026-11-22T15:11:10.807Z",
-    "finishedAt": "2026-11-22T15:12:00.236Z",
+    "startedAt": "2026-11-29T16:08:07.405Z",
+    "finishedAt": "2026-11-29T16:08:32.375Z",
     "discoveryFailures": [],
-    "networkRequests": 20,
-    "editorCalls": 1,
-    "editorAttempts": 2,
+    "networkRequests": 13,
+    "editorCalls": 0,
+    "editorAttempts": 1,
     "rejections": [
       {
-        "candidate": "https://southasia.iclei.org/rising-temperatures-rising-solutions-south-asias-path-to-heat-resilience/",
-        "title": "Ahmedabad — Rising Temperatures, Rising Solutions: South Asia’s Path to Heat Resilience",
-        "reason": "Un même passage est répété dans deux sections : « south asia hub du global heat health » (human et limitations)."
-      },
-      {
-        "candidate": "https://avpn.asia/resources/blog/as-temperatures-soar-philanthropy-can-power-up-south-asias-cooling-innovators/",
-        "title": "Ashden Award for Cooling",
+        "candidate": "https://www.wri.org/insights/nature-based-climate-solutions-sub-saharan-africa",
+        "title": "Chiveve River",
         "reason": "Dossier de preuves insuffisant : deux sources sur deux domaines sont requises."
-      },
-      {
-        "candidate": "https://cee.mit.edu/time-op-ed-how-south-asia-can-adapt-to-extreme-heat/",
-        "title": "Extreme — Time Op-ed: How South Asia Can Adapt to Extreme Heat",
-        "reason": "Dossier de preuves insuffisant : deux sources sur deux domaines sont requises."
-      },
-      {
-        "candidate": "https://ok.pontevedra.gal/en/road-safety-zero-deaths/",
-        "title": "Pontevedra car-free city centre",
-        "reason": "Édition refusée : Le dossier fourni ne contient pas assez de preuves concrètes et chiffrées pour rédiger une fiche détaillée et vérifiable. Les deux sources listées sont des pages générales et un entretien sans description complète et datée des règles, des acteurs précis, des étapes opérationnelles, des résultats mesurés ou des chiffres vérifiables (par ex. dates d'entrée en vigueur, périmètre exact piétonnisé, réductions d'accidents chiffrées). Selon le contrat, il faut des éléments concrets (qui fait quoi, quand, avec quels résultats) ; faute de tels éléments, je dois refuser."
       },
       {
         "candidate": "https://climate-adapt.eea.europa.eu/en/metadata/case-studies/paris-oasis-schoolyard-programme-france",
         "title": "Paris Oasis schoolyards",
-        "reason": "Plafond de rédactions IA par cycle atteint."
+        "reason": "fetch failed"
+      },
+      {
+        "candidate": "https://ok.pontevedra.gal/en/road-safety-zero-deaths/",
+        "title": "Pontevedra car-free city centre",
+        "reason": "Édition refusée : Les sources fournies sont insuffisantes : elles contiennent des pages descriptives et un entretien mais ne donnent pas de règles, chiffres, étapes opérationnelles ni résultats vérifiables permettant de décrire concrètement ce qui a été fait et ce qui s'est mesuré. Le dossier ne permet pas d'indiquer qui a fait quoi, avec quels seuils ou dates précises et quels résultats chiffrés, ni de reconstituer un déroulement pas à pas. Selon les critères, une fiche détaillée exige des preuves chiffrées et opérationnelles (règles appliquées, acteurs identifiables, résultats mesurés) que ces sources ne livrent pas."
+      },
+      {
+        "candidate": "https://uia.urban-initiative.eu/en/uia-cities/athens",
+        "title": "athens",
+        "reason": "Dossier de preuves insuffisant : deux sources sur deux domaines sont requises."
+      },
+      {
+        "candidate": "https://uia.urban-initiative.eu/en/uia-cities/almeria",
+        "title": "almeria",
+        "reason": "Dossier de preuves insuffisant : deux sources sur deux domaines sont requises."
       }
     ]
   },
