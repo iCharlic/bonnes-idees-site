@@ -5,36 +5,36 @@
     "id": "baia-mare-spire-uia",
     "title": "Renaturation par phytoremédiation à Baia Mare",
     "publishedAt": "2026-11-01T14:12:30.769Z",
-    "ageDays": 28
+    "ageDays": 35
   },
   "lastRun": {
     "status": "ATTENTION",
     "message": "Aucune candidate n'a satisfait le contrat éditorial ; la fiche précédente reste publiée.",
-    "startedAt": "2026-11-29T16:08:07.405Z",
-    "finishedAt": "2026-11-29T16:08:32.375Z",
+    "startedAt": "2026-12-06T16:16:28.839Z",
+    "finishedAt": "2026-12-06T16:16:42.567Z",
     "discoveryFailures": [],
-    "networkRequests": 13,
+    "networkRequests": 10,
     "editorCalls": 0,
     "editorAttempts": 1,
     "rejections": [
       {
-        "candidate": "https://www.wri.org/insights/nature-based-climate-solutions-sub-saharan-africa",
-        "title": "Chiveve River",
-        "reason": "Dossier de preuves insuffisant : deux sources sur deux domaines sont requises."
-      },
-      {
-        "candidate": "https://climate-adapt.eea.europa.eu/en/metadata/case-studies/paris-oasis-schoolyard-programme-france",
-        "title": "Paris Oasis schoolyards",
-        "reason": "fetch failed"
+        "candidate": "https://link.springer.com/chapter/10.1007/978-3-031-32076-7_27",
+        "title": "AGRUPAR — The Urgent Role of Urban Agriculture and Food Systems Planning in the Global South",
+        "reason": "Redirection hors périmètre autorisé."
       },
       {
         "candidate": "https://ok.pontevedra.gal/en/road-safety-zero-deaths/",
         "title": "Pontevedra car-free city centre",
-        "reason": "Édition refusée : Les sources fournies sont insuffisantes : elles contiennent des pages descriptives et un entretien mais ne donnent pas de règles, chiffres, étapes opérationnelles ni résultats vérifiables permettant de décrire concrètement ce qui a été fait et ce qui s'est mesuré. Le dossier ne permet pas d'indiquer qui a fait quoi, avec quels seuils ou dates précises et quels résultats chiffrés, ni de reconstituer un déroulement pas à pas. Selon les critères, une fiche détaillée exige des preuves chiffrées et opérationnelles (règles appliquées, acteurs identifiables, résultats mesurés) que ces sources ne livrent pas."
+        "reason": "Édition refusée : Les sources fournies sont insuffisantes pour rédiger une fiche détaillée et vérifiable. Le dossier contient seulement deux notices partielles sans règles chiffrées, sans calendrier précis d’application, sans résultats mesurés (par ex. données d’accidentalité, fréquentation piétonne, périmètre exact, dates d’entrée en vigueur) et sans description claire des acteurs et des étapes concrètes. La consigne exige des preuves publiques d’une initiative en application depuis au moins un an et des éléments mesurables ; ces éléments manquent dans S1 et S2. Je refuse donc de produire la fiche."
       },
       {
-        "candidate": "https://uia.urban-initiative.eu/en/uia-cities/athens",
-        "title": "athens",
+        "candidate": "https://climate-adapt.eea.europa.eu/en/metadata/case-studies/paris-oasis-schoolyard-programme-france",
+        "title": "Paris Oasis schoolyards",
+        "reason": "HTTP 503 pour https://climate-adapt.eea.europa.eu/en/metadata/case-studies/paris-oasis-schoolyard-programme-france"
+      },
+      {
+        "candidate": "https://uia.urban-initiative.eu/en/uia-cities/albertslund",
+        "title": "albertslund",
         "reason": "Dossier de preuves insuffisant : deux sources sur deux domaines sont requises."
       },
       {
