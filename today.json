@@ -1,44 +1,45 @@
 {
-  "id": "baia-mare-spire-uia",
-  "theme": "Villes & innovation",
-  "title": "Renaturation par phytoremédiation à Baia Mare",
-  "summary": "SPIRE a reconverti 7,15 hectares de friches polluées aux métaux lourds à Baia Mare (Roumanie) via des plantations aidant à extraire ou stabiliser les polluants, la création d’une filière biomasse et un hub de soutien aux start‑ups locales.",
-  "place": "Baia Mare",
-  "country": "Romania",
+  "id": "filets-a-brouillard-maroc",
+  "theme": "Eau & climat",
+  "title": "Au Maroc, des filets captent l'eau du brouillard",
+  "summary": "Sur le mont Boutmezguida, dans le sud-ouest marocain, de grands filets recueillent les gouttelettes du brouillard. L'eau descend ensuite par des tuyaux jusqu'aux maisons de 16 villages de l'Anti-Atlas.",
+  "since": "2015",
+  "place": "Mont Boutmezguida, province de Sidi Ifni, Anti‑Atlas",
+  "country": "Maroc",
   "latitude": null,
   "longitude": null,
-  "problem": "Baia Mare hérite d’un passé minier et métallurgique qui a laissé environ 627 hectares de sols contaminés dans l’aire métropolitaine, avec des concentrations de métaux atteignant jusqu’à cinq fois la valeur acceptable. Ces terrains sont déconnectés du tissu urbain, présentent un risque sanitaire et freinent le développement local. Le projet SPIRE ciblait en priorité 7,15 hectares répartis en cinq sites pilotes pour lancer une stratégie de renaturation et de phytoremédiation (usage de plantes pour extraire ou stabiliser les polluants). Le défi combinait la dépollution, la réintégration d’espaces dans la ville, la création d’activités économiques liées à la biomasse et l’implication de la population locale, avec un financement ERDF total annoncé de 2 611 840,4 EUR.",
-  "principle": "L’acteur porteur est la municipalité de Baia Mare, soutenue par un partenariat local (université, associations, entreprises) et financée par le fonds européen ERDF via l’initiative Urban Innovative Actions (UIA). La décision centrale du projet SPIRE, lancée officiellement le 1er septembre 2019, a été de traiter les friches polluées non pas seulement par curage chimique coûteux mais par une stratégie intégrée : 1) appliquer des techniques de phytoremédiation et renaturation sur 7,15 ha pilotes ; 2) créer un Hub de co‑conception en centre‑ville pour encadrer jeunes entrepreneurs et citoyens ; 3) développer une filière circulaire utilisant la biomasse produite pour produire énergie et matériaux de construction expérimentaux. Le projet a aussi prévu des outils numériques (un atlas SIG dynamique et un « Remediation Toolkit ») et une monnaie locale digitale iLEU pour encourager comportements écologiques.",
-  "mechanism": "Le déploiement a suivi un calendrier de livrables et d’actions : 1) création d’un Hub (Casa Schreiber) et livraison du Remediation Toolkit en juin 2020 pour guider les opérations de terrain et la co‑conception ; 2) lancement en novembre 2020 de la monnaie digitale locale iLEU et démarrage des travaux de paysagisme et des actions de phytoremédiation sur les sites pilotes ; 3) mise en place de programmes de mentorat et d’incubation (mai 2021 pour premiers prototypes de matériaux bio‑basés ; septembre 2021 création d’un incubateur pour start‑ups vertes) ; 4) à partir de juillet 2022, finalisation d’un masterplan métropolitain 2050 et livraison du rapport d’évaluation final. Concrètement, la municipalité coordonne les chantiers et le Hub, les équipes techniques appliquent les techniques de phytoremédiation selon le Toolkit et la cartographie SIG, des jeunes entrepreneurs transforment la biomasse en deux filières (production d’énergie pour un bâtiment public et matériaux de construction expérimentaux), et iLEU récompense l’engagement citoyen.",
-  "human": "SPIRE a impliqué explicitement la population et les jeunes : le projet visait 250 jeunes bénéficiaires et a mobilisé environ 3 000 citoyens au total. Le Hub de co‑conception a servi de lieu de formation, mentorat et co‑design pour les habitants et les porteurs de projets. Les « Plantathlons » et activités de terrain (printemps 2021) ont été cités comme moments d’appropriation citoyenne, soutenant dix initiatives écologiques portées par des citoyens. Le projet a aussi prévu des actions éducatives pour changer les pratiques locales et encourager l’entrepreneuriat vert via un incubateur et un programme de mentoring des start‑ups.",
-  "limitations": "Ce qui est mis en œuvre : la co‑conception via le Hub, la livraison du Remediation Toolkit en juin 2020, le lancement d’iLEU en novembre 2020, l’intervention de phytoremédiation sur 7,15 ha pilotes et la structuration d’une filière biomasse (flux vers énergie publique et matériaux). Ce qui relève d’objectifs ou d’évaluations futures : l’upscaling métropolitain vers 2050 (Masterplan 2050) et l’évaluation complète des impacts à long terme sur la qualité des sols et la santé publique. Les sources indiquent des réalisations intermédiaires (prototypes matériels, création de start‑ups) mais ne publient pas dans le dossier fourni des mesures chiffrées d’amélioration des concentrations en métaux dans les sols ni d’évaluation sanitaire finale : ces impacts à long terme restent à mesurer dans le rapport d’évaluation final mentionné.",
+  "problem": "Les villages amazighs des pentes du mont Boutmezguida se trouvent dans une région semi-aride : les pluies diminuent, le niveau des nappes baisse et les routes sont mauvaises. L'eau de pluie gardée dans de petites citernes familiales ne suffisait souvent pas. Des femmes et des filles parcouraient chaque jour de longues distances pour acheter de l'eau de puits dans la vallée ; la collecte prenait près de quatre heures par jour. Une analyse de cette eau de puits a montré des teneurs élevées en uranium, dangereuses pour la santé. La région vit surtout d'apiculture, de petites cultures et d'élevage. Faute de revenus suffisants, des hommes partent chercher du travail en ville, et les villages restent de longs mois habités par les femmes, les enfants et les personnes âgées.",
+  "principle": "L'idée part d'une observation : l'eau manque au sol, mais le brouillard venu de l'océan arrive régulièrement sur les crêtes. L'association marocaine Dar Si Hmad, fondée en 2010 par Aissa Derhem et Jamila Bargach, a choisi de la recueillir avec des filets verticaux. Les gouttelettes se déposent sur la maille, s'écoulent vers le bas puis sont stockées. Aissa Derhem, originaire d'un village de la région, avait découvert cette technique pendant ses études au Canada. La version utilisée aujourd'hui, appelée CloudFisher, a une maille en nid d'abeille qui, selon l'association, double la quantité d'eau recueillie par rapport aux premiers filets et demande moins d'entretien.",
+  "mechanism": "Les filets sont dressés près du sommet du mont Boutmezguida, à environ 1 225 mètres, sur le passage du brouillard. L'eau recueillie coule vers des citernes construites sur la montagne, qui permettent d'en garder jusque dans la saison sèche, puis descend par des tuyaux vers les villages. Elle arrive directement dans les maisons : pendant l'essai pilote, les habitants avaient rejeté le robinet commun, trop difficile à partager entre plusieurs foyers. Une station météo surveille les conditions au sommet. Des téléphones adaptés, les « FogPhones », permettent aux femmes peu alphabétisées de signaler par des images et des messages l'état du réseau. L'association organise aussi des ateliers sur l'eau et l'hygiène et une école de l'eau pour les enfants.",
+  "human": "Selon la fondation allemande WasserStiftung, partenaire du projet, l'installation fournit de l'eau potable à environ 1 300 personnes et à une école, et sert aussi aux cultures et à quelque 7 000 têtes de bétail. La Stanford Social Innovation Review indique que l'association a atteint 150 foyers, soit 82 % des ménages des villages où elle travaille. Elle relève moins de temps passé à chercher l'eau, moins de maladies liées à l'eau et plus de filles à l'école, sans chiffrer ces effets. Le changement n'a pas été que positif : aller chercher l'eau donnait aux femmes un rôle reconnu et des moments de transmission entre générations. L'arrivée de l'eau à domicile a affaibli ce rôle, et les FogPhones ont été conçus en partie pour leur en redonner un.",
+  "limitations": "La technique ne fonctionne que là où le brouillard est fréquent, en altitude et bien exposé : elle ne peut pas être installée n'importe où. La quantité d'eau dépend de la météo et des saisons. Au début, une partie des habitants se méfiait de cette technologie venue d'ailleurs, et l'association a organisé des séances d'information pour gagner leur confiance. Les sources soulignent la sécheresse croissante, qui fait mourir des arganiers importants pour l'apiculture. L'association elle-même refuse de qualifier son projet de durable, faute de pouvoir le mesurer dans un environnement aussi changeant. L'investissement n'est pas négligeable : la phase menée de 2016 à 2018 représentait un budget total de 600 000 euros, financé en grande partie par des bailleurs étrangers.",
   "examples": [
     {
-      "text": "7,15 hectares de sites pilotes — SPIRE a ciblé 7,15 ha de terrains pollués pour des opérations de phytoremédiation et renaturation, destinées à servir de démonstrateurs pour une stratégie de remédiation à plus grande échelle.",
+      "text": "Entre mars 2016 et décembre 2018, 31 filets CloudFisher ont été installés, soit 1 686 m² de surface de captage au sommet de la montagne.",
       "citations": [
-        "S1"
+        "S2"
       ]
     },
     {
-      "text": "627 hectares contaminés dans l’aire métropolitaine — le projet part du constat qu’environ 627 ha sont pollués par l’activité minière et métallurgique, avec des concentrations de métaux jusqu’à cinq fois la valeur acceptable.",
+      "text": "Le réseau compte 26 km de tuyaux et cinq citernes de 100, 150, 150, 210 et 250 m³, qui permettent de conserver l'eau pour les périodes sans brouillard.",
       "citations": [
-        "S1"
+        "S2"
       ]
     },
     {
-      "text": "Budget ERDF : 2 611 840,4 EUR — montant total du financement européen alloué au projet SPIRE pour couvrir les actions de co‑conception, remédiation, formation et création de filières biomasse.",
+      "text": "En moyenne sur l'année, chaque mètre carré de filet donne 22 litres, soit 37 092 litres pour l'ensemble des 31 filets lors d'un jour de brouillard.",
       "citations": [
-        "S1"
+        "S2"
       ]
     },
     {
-      "text": "Trois start‑ups bio‑basées — SPIRE a prévu l’émergence de trois start‑ups utilisant la biomasse issue des sites renaturés pour produire matériaux innovants destinés au secteur de la construction.",
+      "text": "Selon la fondation partenaire, chaque membre d'une famille peut disposer jusqu'à 12 litres d'eau par jour ; la famille choisit quoi faire de ce qui n'est pas utilisé à la maison.",
       "citations": [
-        "S1"
+        "S2"
       ]
     },
     {
-      "text": "iLEU, monnaie digitale locale — lancée en novembre 2020, cette monnaie numérique locale vise à récompenser les comportements environnementaux, l’implication citoyenne et l’éco‑entrepreneuriat.",
+      "text": "La fondation Munich Re a apporté plus de 400 000 euros sur cinq ans, jusqu'en 2018, et l'agence américaine USAID une première subvention de 60 000 dollars en 2013.",
       "citations": [
         "S1"
       ]
@@ -46,36 +47,29 @@
   ],
   "walkthrough": [
     {
-      "title": "Préparation et outils",
-      "text": "En juin 2020 le projet a livré un Remediation Toolkit et inauguré le Hub SPIRE (Casa Schreiber). Le Toolkit rassemble méthodes et critères pour sélectionner les plantes et techniques de phytoremédiation, guider les interventions et standardiser la cartographie via l’atlas SIG dynamique. Le Hub accueille ateliers de co‑conception et sessions de formation pour les techniciens, entrepreneurs et citoyens.",
+      "title": "Étudier la montagne",
+      "text": "À partir de 2006, des spécialistes de l'organisation canadienne FogQuest et de l'université de La Laguna, en Espagne, évaluent le potentiel du mont Boutmezguida. Son sommet reçoit bien le brouillard qui avance depuis la côte vers l'intérieur des terres.",
       "citations": [
         "S1"
       ]
     },
     {
-      "title": "Lancement sur le terrain",
-      "text": "En novembre 2020 SPIRE a lancé iLEU, la monnaie digitale locale, et a commencé le paysage et la plantation sur les cinq sites pilotes (7,15 ha au total). Les équipes suivent le Toolkit et utilisent le SIG dynamique pour planifier où et comment planter selon les niveaux de contamination identifiés.",
+      "title": "Essayer et écouter",
+      "text": "En 2011, un essai pilote recueille assez d'eau, mais les habitants se méfient et rejettent le robinet commun. L'association revoit son réseau pour amener l'eau dans chaque foyer et multiplie les séances d'information.",
       "citations": [
         "S1"
       ]
     },
     {
-      "title": "Valorisation de la biomasse",
-      "text": "À partir de 2021 le projet a testé deux filières pour la biomasse produite : 1) production d’énergie destinée à un bâtiment public et 2) transformation en matériaux expérimentaux pour la construction. En mai 2021 sont apparus les premiers prototypes de matériaux bio‑basés, fruits du mentorat au Hub.",
+      "title": "Construire à grande échelle",
+      "text": "De 2016 à 2018, avec notamment le financement du ministère allemand de la Coopération, les équipes montent les filets CloudFisher, posent les tuyaux et construisent les citernes. L'eau obtenue respecte les normes de potabilité de l'Organisation mondiale de la santé, selon la fondation partenaire.",
       "citations": [
-        "S1"
+        "S2"
       ]
     },
     {
-      "title": "Incubation et entrepreneuriat",
-      "text": "En septembre 2021 SPIRE a ouvert un incubateur pour start‑ups vertes. Le Hub a mentorié des jeunes entrepreneurs et facilité la création d’au moins trois start‑ups bio‑basées qui prototypent matériaux et processus industriels en cascade.",
-      "citations": [
-        "S1"
-      ]
-    },
-    {
-      "title": "Bilan et planification métropolitaine",
-      "text": "En juillet 2022 le projet a livré le Masterplan Métropolitain 2050 et un rapport d’évaluation final, destinés à capitaliser l’expérience et proposer un cadre d’extension au‑delà des 7,15 hectares traités.",
+      "title": "Surveiller et transmettre",
+      "text": "Une station météo suit les conditions au sommet. Les femmes des villages signalent les problèmes avec les FogPhones, créés en 2014, tandis que des ateliers et une école de l'eau accompagnent les familles dans ce changement.",
       "citations": [
         "S1"
       ]
@@ -83,29 +77,30 @@
   ],
   "glossary": [
     {
-      "term": "Phytoremédiation",
-      "definition": "Technique qui utilise des plantes pour extraire, stabiliser ou immobiliser des polluants présents dans le sol, en réduisant les risques ou en facilitant une valorisation ultérieure des biomasses.",
+      "term": "Collecte du brouillard",
+      "definition": "Technique qui consiste à tendre des filets verticaux sur le passage du brouillard pour recueillir les gouttelettes qui s'y déposent.",
+      "citations": [
+        "S3"
+      ]
+    },
+    {
+      "term": "CloudFisher",
+      "definition": "Modèle de grand filet à brouillard, avec une maille en nid d'abeille, utilisé sur le mont Boutmezguida.",
+      "citations": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "term": "Amazighs",
+      "definition": "Peuple autochtone d'Afrique du Nord, aussi appelé berbère, auquel appartiennent les habitants de ces villages.",
       "citations": [
         "S1"
       ]
     },
     {
-      "term": "Remediation Toolkit",
-      "definition": "Document opérationnel livré en juin 2020 fournissant méthodes, critères et procédures pour planifier et exécuter les interventions de renaturation et de phytoremédiation sur les sites pilotes.",
-      "citations": [
-        "S1"
-      ]
-    },
-    {
-      "term": "iLEU",
-      "definition": "Monnaie digitale locale lancée en novembre 2020 pour récompenser l’engagement citoyen et encourager l’adoption de solutions fondées sur la nature et l’éco‑entrepreneuriat.",
-      "citations": [
-        "S1"
-      ]
-    },
-    {
-      "term": "SIG dynamique (GIS Dynamic Atlas)",
-      "definition": "Système d’information géographique interactif prévu pour cartographier, analyser et visualiser les données des sites pollués et guider les co‑conceptions et interventions sur le terrain.",
+      "term": "FogPhones",
+      "definition": "Téléphones adaptés qui permettent à des femmes peu alphabétisées de signaler l'état du réseau d'eau à l'aide d'images et de messages.",
       "citations": [
         "S1"
       ]
@@ -113,67 +108,84 @@
   ],
   "history": [
     {
-      "year": "01/09/2019",
-      "text": "Démarrage officiel du projet SPIRE (Smart Post‑Industrial Regenerative Ecosystem) sous l’initiative Urban Innovative Actions, porté par la municipalité de Baia Mare avec un consortium local.",
+      "year": "2006",
+      "text": "Début des études sur le potentiel de captage du brouillard au mont Boutmezguida.",
       "citations": [
         "S1"
       ]
     },
     {
-      "year": "06/2020",
-      "text": "Livraison du Remediation Toolkit et inauguration du Hub SPIRE au sein de Casa Schreiber, documents et lieu destinés à piloter les opérations de phytoremédiation et la co‑conception citoyenne.",
+      "year": "2010",
+      "text": "Fondation de l'association Dar Si Hmad par Aissa Derhem et Jamila Bargach.",
       "citations": [
         "S1"
       ]
     },
     {
-      "year": "11/2020",
-      "text": "Lancement de la monnaie digitale locale iLEU et début des opérations de paysagisme et des premières interventions de phytoremédiation sur les sites pilotes.",
+      "year": "2011",
+      "text": "Lancement de l'essai pilote avec l'organisation canadienne FogQuest.",
       "citations": [
         "S1"
       ]
     },
     {
-      "year": "07/2022",
-      "text": "Publication du Masterplan pour l’aire métropolitaine de Baia Mare 2050 et livraison du rapport d’évaluation final annoncé comme clôture des activités principales du projet.",
+      "year": "2015",
+      "text": "Construction d'un grand système de captage et de distribution dans l'Anti-Atlas.",
       "citations": [
-        "S1"
+        "S3"
+      ]
+    },
+    {
+      "year": "2016–2018",
+      "text": "Extension avec les filets CloudFisher, qui permet d'alimenter 16 villages.",
+      "citations": [
+        "S2"
       ]
     }
   ],
   "citations": {
     "problem": [
-      "S1"
-    ],
-    "principle": [
       "S1",
       "S2"
     ],
+    "principle": [
+      "S1",
+      "S3"
+    ],
     "mechanism": [
-      "S1"
+      "S1",
+      "S2"
     ],
     "human": [
-      "S1"
+      "S1",
+      "S2"
     ],
     "limitations": [
-      "S1"
+      "S1",
+      "S2"
     ]
   },
   "sources": [
     {
       "id": "S1",
-      "label": "Urban Innovative Actions — fiches de villes",
-      "url": "https://uia.urban-initiative.eu/en/uia-cities/baia-mare"
+      "label": "Stanford Social Innovation Review — l'eau du brouillard",
+      "url": "https://ssir.org/articles/entry/conjuring_liquid_gold_from_air"
     },
     {
       "id": "S2",
-      "label": "Visit the new EUI website!",
-      "url": "https://www.urban-initiative.eu/"
+      "label": "WasserStiftung — le projet du mont Boutmezguida",
+      "url": "https://www.wasserstiftung.de/en/projects/morocco-mount-boutmezguida/"
+    },
+    {
+      "id": "S3",
+      "label": "Wikipédia (anglais) — collecte du brouillard",
+      "url": "https://en.wikipedia.org/wiki/Fog_collection"
     }
   ],
-  "publishedAt": "2026-11-01T14:12:30.769Z",
-  "publicationMode": "weekly-automatic",
+  "publishedAt": "2026-12-07T17:12:26.529Z",
+  "publicationMode": "manual-approved",
   "generated": true,
   "format": 2,
-  "evidenceFingerprint": "eaeb82a0489d8cdf995c9fdfabb968b3d8226623f1f1e3bdfda01a2b62576f22"
+  "evidenceFingerprint": "d5621f6640ff760e0cde41e49b8f7ca2f9fc25f1b4ac4609105f6efe49e4d94e",
+  "candidateUrl": "https://ssir.org/articles/entry/conjuring_liquid_gold_from_air"
 }

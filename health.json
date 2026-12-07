@@ -1,48 +1,22 @@
 {
-  "status": "ATTENTION",
-  "message": "La dernière publication exige une vérification ; aucune fiche non validée n'est mise en ligne.",
+  "status": "OK",
+  "message": "La publication hebdomadaire est valide et récente.",
   "latest": {
-    "id": "baia-mare-spire-uia",
-    "title": "Renaturation par phytoremédiation à Baia Mare",
-    "publishedAt": "2026-11-01T14:12:30.769Z",
-    "ageDays": 35
+    "id": "filets-a-brouillard-maroc",
+    "title": "Au Maroc, des filets captent l'eau du brouillard",
+    "publishedAt": "2026-12-07T17:12:26.529Z",
+    "ageDays": 0
   },
   "lastRun": {
-    "status": "ATTENTION",
-    "message": "Aucune candidate n'a satisfait le contrat éditorial ; la fiche précédente reste publiée.",
-    "startedAt": "2026-12-06T16:16:28.839Z",
-    "finishedAt": "2026-12-06T16:16:42.567Z",
-    "discoveryFailures": [],
-    "networkRequests": 10,
-    "editorCalls": 0,
-    "editorAttempts": 1,
-    "rejections": [
-      {
-        "candidate": "https://link.springer.com/chapter/10.1007/978-3-031-32076-7_27",
-        "title": "AGRUPAR — The Urgent Role of Urban Agriculture and Food Systems Planning in the Global South",
-        "reason": "Redirection hors périmètre autorisé."
-      },
-      {
-        "candidate": "https://ok.pontevedra.gal/en/road-safety-zero-deaths/",
-        "title": "Pontevedra car-free city centre",
-        "reason": "Édition refusée : Les sources fournies sont insuffisantes pour rédiger une fiche détaillée et vérifiable. Le dossier contient seulement deux notices partielles sans règles chiffrées, sans calendrier précis d’application, sans résultats mesurés (par ex. données d’accidentalité, fréquentation piétonne, périmètre exact, dates d’entrée en vigueur) et sans description claire des acteurs et des étapes concrètes. La consigne exige des preuves publiques d’une initiative en application depuis au moins un an et des éléments mesurables ; ces éléments manquent dans S1 et S2. Je refuse donc de produire la fiche."
-      },
-      {
-        "candidate": "https://climate-adapt.eea.europa.eu/en/metadata/case-studies/paris-oasis-schoolyard-programme-france",
-        "title": "Paris Oasis schoolyards",
-        "reason": "HTTP 503 pour https://climate-adapt.eea.europa.eu/en/metadata/case-studies/paris-oasis-schoolyard-programme-france"
-      },
-      {
-        "candidate": "https://uia.urban-initiative.eu/en/uia-cities/albertslund",
-        "title": "albertslund",
-        "reason": "Dossier de preuves insuffisant : deux sources sur deux domaines sont requises."
-      },
-      {
-        "candidate": "https://uia.urban-initiative.eu/en/uia-cities/almeria",
-        "title": "almeria",
-        "reason": "Dossier de preuves insuffisant : deux sources sur deux domaines sont requises."
-      }
-    ]
+    "status": "OK",
+    "message": "Fiche relue publiée : Au Maroc, des filets captent l'eau du brouillard.",
+    "finishedAt": "2026-12-07T17:12:26.535Z",
+    "card": {
+      "id": "filets-a-brouillard-maroc",
+      "title": "Au Maroc, des filets captent l'eau du brouillard"
+    },
+    "archiveName": "published/archive/2026-12-07-filets-a-brouillard-maroc.json",
+    "archiveCount": 3
   },
   "controls": {
     "cadence": "weekly",
