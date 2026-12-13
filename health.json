@@ -1,22 +1,43 @@
 {
-  "status": "OK",
-  "message": "La publication hebdomadaire est valide et récente.",
+  "status": "ATTENTION",
+  "message": "La dernière publication exige une vérification ; aucune fiche non validée n'est mise en ligne.",
   "latest": {
     "id": "filets-a-brouillard-maroc",
     "title": "Au Maroc, des filets captent l'eau du brouillard",
     "publishedAt": "2026-12-07T17:12:26.529Z",
-    "ageDays": 0
+    "ageDays": 6
   },
   "lastRun": {
-    "status": "OK",
-    "message": "Fiche relue publiée : Au Maroc, des filets captent l'eau du brouillard.",
-    "finishedAt": "2026-12-07T17:12:26.535Z",
-    "card": {
-      "id": "filets-a-brouillard-maroc",
-      "title": "Au Maroc, des filets captent l'eau du brouillard"
-    },
-    "archiveName": "published/archive/2026-12-07-filets-a-brouillard-maroc.json",
-    "archiveCount": 3
+    "status": "ATTENTION",
+    "message": "Aucune candidate n'a satisfait le contrat éditorial ; la fiche précédente reste publiée.",
+    "startedAt": "2026-12-13T22:43:55.627Z",
+    "finishedAt": "2026-12-13T22:44:56.063Z",
+    "discoveryFailures": [],
+    "networkRequests": 11,
+    "editorCalls": 2,
+    "editorAttempts": 3,
+    "rejections": [
+      {
+        "candidate": "https://www.jaipurfoot.org/",
+        "title": "Jaipur Foot prosthesis",
+        "reason": "Un même passage est répété dans deux sections : « par le craftsman ram chandra sharma et le chirurgien orthopediste » (principle et history0)."
+      },
+      {
+        "candidate": "https://oecdecoscope.blog/2021/12/13/finlands-zero-homeless-strategy-lessons-from-a-success-story/",
+        "title": "Finland Housing First homelessness",
+        "reason": "Édition refusée : Le dossier fourni ne permet pas de rédiger une fiche complète et sourcée selon le contrat : il rassemble analyses et chiffres (notamment ARA/2020 et OCDE) mais ne donne pas une date claire à laquelle la stratégie « Housing First » a été officiellement lancée en Finlande ni un déroulement réglementaire précis. Le dossier contient des bilans (2020) mais pas de description complète et datée des règles, étapes administratives et acteurs responsables dès l’entrée en vigueur, ce qui empêche de décrire de façon fiable qui a fait quoi, quand et comment. Conformément aux règles, je refuse."
+      },
+      {
+        "candidate": "https://fundacioncanguro.co/en/fundacion-canguro-english/",
+        "title": "Kangaroo care Bogota premature",
+        "reason": "Un même passage est répété dans deux sections : « recommande la kmc pour les nouveau nes prematures ou de » (example1 et history1)."
+      },
+      {
+        "candidate": "https://www.ipop.si/en/2016/02/03/how-ljubljana-turned-itself-into-europes-green-capital/",
+        "title": "Ljubljana pedestrian city centre",
+        "reason": "Plafond de rédactions IA par cycle atteint."
+      }
+    ]
   },
   "controls": {
     "cadence": "weekly",
